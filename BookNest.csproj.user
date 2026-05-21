@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="AdminDashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AllBooksForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="BookCrudForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="BookPreviewForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FeedbackForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="MainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="LoginForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="MyShelfForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="PDFViewForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="RegisterForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ReportForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="SubscriptionForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UserCrudForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UserDashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UserFeedback.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UserProfile.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

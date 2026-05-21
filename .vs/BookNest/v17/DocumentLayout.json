@@ -1,0 +1,738 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\allbooksform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|solutionrelative:allbooksform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|c:\\users\\geeshanu gayan\\desktop\\mine\\sem 3\\vap\\labsheets\\booknest\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|solutionrelative:admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\bookpreviewform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|solutionrelative:bookpreviewform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|solutionrelative:admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\usercrudform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|solutionrelative:usercrudform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|c:\\users\\geeshanu gayan\\desktop\\mine\\sem 3\\vap\\labsheets\\booknest\\bookpreviewform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|solutionrelative:bookpreviewform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|c:\\users\\geeshanu gayan\\desktop\\mine\\sem 3\\vap\\labsheets\\booknest\\pdfviewform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|solutionrelative:pdfviewform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|c:\\users\\geeshanu gayan\\desktop\\mine\\sem 3\\vap\\labsheets\\booknest\\pdfviewform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|solutionrelative:pdfviewform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|c:\\users\\geeshanu gayan\\desktop\\mine\\sem 3\\vap\\labsheets\\booknest\\myshelfform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|solutionrelative:myshelfform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\myshelfform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|solutionrelative:myshelfform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|c:\\users\\geeshanu gayan\\desktop\\mine\\sem 3\\vap\\labsheets\\booknest\\usercrudform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|solutionrelative:usercrudform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|c:\\users\\geeshanu gayan\\desktop\\mine\\sem 3\\vap\\labsheets\\booknest\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|solutionrelative:user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|c:\\users\\geeshanu gayan\\desktop\\mine\\sem 3\\vap\\labsheets\\booknest\\userdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|solutionrelative:userdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\userdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|solutionrelative:userdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\userfeedback.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|solutionrelative:userfeedback.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|c:\\users\\geeshanu gayan\\desktop\\mine\\sem 3\\vap\\labsheets\\booknest\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|solutionrelative:admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|c:\\users\\geeshanu gayan\\desktop\\mine\\sem 3\\vap\\labsheets\\booknest\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|solutionrelative:databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\registerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|solutionrelative:registerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|c:\\users\\geeshanu gayan\\desktop\\mine\\sem 3\\vap\\labsheets\\booknest\\registerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|solutionrelative:registerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|c:\\users\\geeshanu gayan\\desktop\\mine\\sem 3\\vap\\labsheets\\booknest\\csvbackupmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|solutionrelative:csvbackupmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|c:\\users\\geeshanu gayan\\desktop\\mine\\sem 3\\vap\\labsheets\\booknest\\subscriptionform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|solutionrelative:subscriptionform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\subscriptionform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|solutionrelative:subscriptionform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|c:\\users\\geeshanu gayan\\desktop\\mine\\sem 3\\vap\\labsheets\\booknest\\bookcrudform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|solutionrelative:bookcrudform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\userprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|solutionrelative:userprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\bookcrudform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|solutionrelative:bookcrudform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|c:\\users\\geeshanu gayan\\desktop\\mine\\sem 3\\vap\\labsheets\\booknest\\userprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|solutionrelative:userprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|c:\\users\\geeshanu gayan\\desktop\\mine\\sem 3\\vap\\labsheets\\booknest\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|solutionrelative:book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|c:\\users\\geeshanu gayan\\desktop\\mine\\sem 3\\vap\\labsheets\\booknest\\userrecords.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|solutionrelative:userrecords.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|c:\\users\\geeshanu gayan\\desktop\\mine\\sem 3\\vap\\labsheets\\booknest\\enduser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|solutionrelative:enduser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|c:\\users\\geeshanu gayan\\desktop\\mine\\sem 3\\vap\\labsheets\\booknest\\bookcrudform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|solutionrelative:bookcrudform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|c:\\users\\geeshanu gayan\\desktop\\mine\\sem 3\\vap\\labsheets\\booknest\\userprofile.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|solutionrelative:userprofile.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|c:\\users\\geeshanu gayan\\desktop\\mine\\sem 3\\vap\\labsheets\\booknest\\subscription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|solutionrelative:subscription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\reportform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|solutionrelative:reportform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|c:\\users\\geeshanu gayan\\desktop\\mine\\sem 3\\vap\\labsheets\\booknest\\allbooksform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|solutionrelative:allbooksform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|c:\\users\\geeshanu gayan\\desktop\\mine\\sem 3\\vap\\labsheets\\booknest\\reportform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|solutionrelative:reportform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|c:\\users\\geeshanu gayan\\desktop\\mine\\sem 3\\vap\\labsheets\\booknest\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|c:\\users\\geeshanu gayan\\desktop\\mine\\sem 3\\vap\\labsheets\\booknest\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|c:\\users\\geeshanu gayan\\desktop\\mine\\sem 3\\vap\\labsheets\\booknest\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|solutionrelative:loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|solutionrelative:loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|c:\\users\\geeshanu gayan\\desktop\\mine\\sem 3\\vap\\labsheets\\booknest\\feedbackform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|solutionrelative:feedbackform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\feedbackform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|solutionrelative:feedbackform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|c:\\users\\geeshanu gayan\\desktop\\mine\\sem 3\\vap\\labsheets\\booknest\\feedbackrecords.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|solutionrelative:feedbackrecords.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|c:\\users\\geeshanu gayan\\desktop\\mine\\sem 3\\vap\\labsheets\\booknest\\authmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|solutionrelative:authmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|c:\\users\\geeshanu gayan\\desktop\\mine\\sem 3\\vap\\labsheets\\booknest\\userfeedback.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54472FD-DFB5-4D07-B36A-AB8FA2402F88}|BookNest.csproj|solutionrelative:userfeedback.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UserDashboard.cs",
+              "DocumentMoniker": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\UserDashboard.cs",
+              "RelativeDocumentMoniker": "UserDashboard.cs",
+              "ToolTip": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\UserDashboard.cs",
+              "RelativeToolTip": "UserDashboard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T10:58:37.715Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserCrudForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\UserCrudForm.cs",
+              "RelativeDocumentMoniker": "UserCrudForm.cs",
+              "ToolTip": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\UserCrudForm.cs [Design]",
+              "RelativeToolTip": "UserCrudForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T15:15:24.142Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AdminDashboard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\AdminDashboard.cs",
+              "RelativeDocumentMoniker": "AdminDashboard.cs",
+              "ToolTip": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\AdminDashboard.cs [Design]",
+              "RelativeToolTip": "AdminDashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T10:10:17.012Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BookPreviewForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\BookPreviewForm.cs",
+              "RelativeDocumentMoniker": "BookPreviewForm.cs",
+              "ToolTip": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\BookPreviewForm.cs [Design]",
+              "RelativeToolTip": "BookPreviewForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T10:06:13.264Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AdminDashboard.cs",
+              "DocumentMoniker": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\AdminDashboard.cs",
+              "RelativeDocumentMoniker": "AdminDashboard.cs",
+              "ToolTip": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\AdminDashboard.cs",
+              "RelativeToolTip": "AdminDashboard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T10:10:19.029Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AllBooksForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\AllBooksForm.cs",
+              "RelativeDocumentMoniker": "AllBooksForm.cs",
+              "ToolTip": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\AllBooksForm.cs [Design]",
+              "RelativeToolTip": "AllBooksForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T13:19:16.96Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BookPreviewForm.cs",
+              "DocumentMoniker": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\BookPreviewForm.cs",
+              "RelativeDocumentMoniker": "BookPreviewForm.cs",
+              "ToolTip": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\BookPreviewForm.cs",
+              "RelativeToolTip": "BookPreviewForm.cs",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAAAHEAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T10:06:15.413Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PDFViewForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\PDFViewForm.cs",
+              "RelativeDocumentMoniker": "PDFViewForm.cs",
+              "ToolTip": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\PDFViewForm.cs [Design]",
+              "RelativeToolTip": "PDFViewForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T15:06:51.24Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UserCrudForm.cs",
+              "DocumentMoniker": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\UserCrudForm.cs",
+              "RelativeDocumentMoniker": "UserCrudForm.cs",
+              "ToolTip": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\UserCrudForm.cs",
+              "RelativeToolTip": "UserCrudForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T15:15:26.232Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MyShelfForm.cs",
+              "DocumentMoniker": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\MyShelfForm.cs",
+              "RelativeDocumentMoniker": "MyShelfForm.cs",
+              "ToolTip": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\MyShelfForm.cs",
+              "RelativeToolTip": "MyShelfForm.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAAAF4AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T10:05:54.693Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MyShelfForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\MyShelfForm.cs",
+              "RelativeDocumentMoniker": "MyShelfForm.cs",
+              "ToolTip": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\MyShelfForm.cs [Design]",
+              "RelativeToolTip": "MyShelfForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T10:05:52.689Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PDFViewForm.cs",
+              "DocumentMoniker": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\PDFViewForm.cs",
+              "RelativeDocumentMoniker": "PDFViewForm.cs",
+              "ToolTip": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\PDFViewForm.cs",
+              "RelativeToolTip": "PDFViewForm.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAAADAAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T15:06:53.332Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\User.cs",
+              "RelativeDocumentMoniker": "User.cs",
+              "ToolTip": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\User.cs",
+              "RelativeToolTip": "User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T11:49:55.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UserDashboard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\UserDashboard.cs",
+              "RelativeDocumentMoniker": "UserDashboard.cs",
+              "ToolTip": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\UserDashboard.cs [Design]",
+              "RelativeToolTip": "UserDashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T10:10:10.008Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UserFeedback.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\UserFeedback.cs",
+              "RelativeDocumentMoniker": "UserFeedback.cs",
+              "ToolTip": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\UserFeedback.cs [Design]",
+              "RelativeToolTip": "UserFeedback.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T16:08:26.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Admin.cs",
+              "DocumentMoniker": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\Admin.cs",
+              "RelativeDocumentMoniker": "Admin.cs",
+              "ToolTip": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\Admin.cs",
+              "RelativeToolTip": "Admin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T12:04:17.871Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DatabaseHelper.cs",
+              "DocumentMoniker": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\DatabaseHelper.cs",
+              "RelativeDocumentMoniker": "DatabaseHelper.cs",
+              "ToolTip": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\DatabaseHelper.cs",
+              "RelativeToolTip": "DatabaseHelper.cs",
+              "ViewState": "AgIAAKkBAAAAAAAAAAAAABMAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T10:50:39.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "RegisterForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\RegisterForm.cs",
+              "RelativeDocumentMoniker": "RegisterForm.cs",
+              "ToolTip": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\RegisterForm.cs [Design]",
+              "RelativeToolTip": "RegisterForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T15:08:38.326Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "RegisterForm.cs",
+              "DocumentMoniker": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\RegisterForm.cs",
+              "RelativeDocumentMoniker": "RegisterForm.cs",
+              "ToolTip": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\RegisterForm.cs",
+              "RelativeToolTip": "RegisterForm.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAAEAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T15:08:40.489Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CSVBackupManager.cs",
+              "DocumentMoniker": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\CSVBackupManager.cs",
+              "RelativeDocumentMoniker": "CSVBackupManager.cs",
+              "ToolTip": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\CSVBackupManager.cs",
+              "RelativeToolTip": "CSVBackupManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwCAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T14:34:25.012Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "SubscriptionForm.cs",
+              "DocumentMoniker": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\SubscriptionForm.cs",
+              "RelativeDocumentMoniker": "SubscriptionForm.cs",
+              "ToolTip": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\SubscriptionForm.cs",
+              "RelativeToolTip": "SubscriptionForm.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAAAA0AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T12:10:50.385Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "SubscriptionForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\SubscriptionForm.cs",
+              "RelativeDocumentMoniker": "SubscriptionForm.cs",
+              "ToolTip": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\SubscriptionForm.cs [Design]",
+              "RelativeToolTip": "SubscriptionForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T15:14:51.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "BookCrudForm.cs",
+              "DocumentMoniker": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\BookCrudForm.cs",
+              "RelativeDocumentMoniker": "BookCrudForm.cs",
+              "ToolTip": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\BookCrudForm.cs",
+              "RelativeToolTip": "BookCrudForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T10:06:25.773Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "BookCrudForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\BookCrudForm.cs",
+              "RelativeDocumentMoniker": "BookCrudForm.cs",
+              "ToolTip": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\BookCrudForm.cs [Design]",
+              "RelativeToolTip": "BookCrudForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T10:06:23.15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "UserProfile.cs",
+              "DocumentMoniker": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\UserProfile.cs",
+              "RelativeDocumentMoniker": "UserProfile.cs",
+              "ToolTip": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\UserProfile.cs",
+              "RelativeToolTip": "UserProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T10:58:27.607Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "UserProfile.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\UserProfile.cs",
+              "RelativeDocumentMoniker": "UserProfile.cs",
+              "ToolTip": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\UserProfile.cs [Design]",
+              "RelativeToolTip": "UserProfile.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T10:46:56.219Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\Book.cs",
+              "RelativeDocumentMoniker": "Book.cs",
+              "ToolTip": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\Book.cs",
+              "RelativeToolTip": "Book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T12:23:05.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "UserRecords.cs",
+              "DocumentMoniker": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\UserRecords.cs",
+              "RelativeDocumentMoniker": "UserRecords.cs",
+              "ToolTip": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\UserRecords.cs",
+              "RelativeToolTip": "UserRecords.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T12:24:29.843Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "EndUser.cs",
+              "DocumentMoniker": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\EndUser.cs",
+              "RelativeDocumentMoniker": "EndUser.cs",
+              "ToolTip": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\EndUser.cs",
+              "RelativeToolTip": "EndUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T11:59:45.79Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "UserProfile.resx",
+              "DocumentMoniker": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\UserProfile.resx",
+              "RelativeDocumentMoniker": "UserProfile.resx",
+              "ToolTip": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\UserProfile.resx",
+              "RelativeToolTip": "UserProfile.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-08-12T15:20:04.943Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "BookCrudForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\BookCrudForm.Designer.cs",
+              "RelativeDocumentMoniker": "BookCrudForm.Designer.cs",
+              "ToolTip": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\BookCrudForm.Designer.cs",
+              "RelativeToolTip": "BookCrudForm.Designer.cs",
+              "ViewState": "AgIAAJgAAAAAAAAAAAAAAJ0AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T15:22:13.199Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ReportForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\ReportForm.cs",
+              "RelativeDocumentMoniker": "ReportForm.cs",
+              "ToolTip": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\ReportForm.cs [Design]",
+              "RelativeToolTip": "ReportForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T15:10:19.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ReportForm.cs",
+              "DocumentMoniker": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\ReportForm.cs",
+              "RelativeDocumentMoniker": "ReportForm.cs",
+              "ToolTip": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\ReportForm.cs",
+              "RelativeToolTip": "ReportForm.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAACgAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T15:10:22.448Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "AllBooksForm.cs",
+              "DocumentMoniker": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\AllBooksForm.cs",
+              "RelativeDocumentMoniker": "AllBooksForm.cs",
+              "ToolTip": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\AllBooksForm.cs",
+              "RelativeToolTip": "AllBooksForm.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAAAHQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T11:55:57.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Subscription.cs",
+              "DocumentMoniker": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\Subscription.cs",
+              "RelativeDocumentMoniker": "Subscription.cs",
+              "ToolTip": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\Subscription.cs",
+              "RelativeToolTip": "Subscription.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAAADoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T12:24:01.301Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T15:08:33.607Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\MainForm.cs",
+              "RelativeDocumentMoniker": "MainForm.cs",
+              "ToolTip": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\MainForm.cs",
+              "RelativeToolTip": "MainForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T15:05:44.971Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "MainForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\MainForm.cs",
+              "RelativeDocumentMoniker": "MainForm.cs",
+              "ToolTip": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\MainForm.cs [Design]",
+              "RelativeToolTip": "MainForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T15:05:42.815Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "FeedbackRecords.cs",
+              "DocumentMoniker": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\FeedbackRecords.cs",
+              "RelativeDocumentMoniker": "FeedbackRecords.cs",
+              "ToolTip": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\FeedbackRecords.cs",
+              "RelativeToolTip": "FeedbackRecords.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T14:41:31.093Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "FeedbackForm.cs",
+              "DocumentMoniker": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\FeedbackForm.cs",
+              "RelativeDocumentMoniker": "FeedbackForm.cs",
+              "ToolTip": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\FeedbackForm.cs",
+              "RelativeToolTip": "FeedbackForm.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAAABYAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T14:41:02.439Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "FeedbackForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\FeedbackForm.cs",
+              "RelativeDocumentMoniker": "FeedbackForm.cs",
+              "ToolTip": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\FeedbackForm.cs [Design]",
+              "RelativeToolTip": "FeedbackForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T14:41:00.513Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "LoginForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\LoginForm.cs",
+              "RelativeDocumentMoniker": "LoginForm.cs",
+              "ToolTip": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\LoginForm.cs [Design]",
+              "RelativeToolTip": "LoginForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T11:49:00.098Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\LoginForm.cs",
+              "RelativeDocumentMoniker": "LoginForm.cs",
+              "ToolTip": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\LoginForm.cs",
+              "RelativeToolTip": "LoginForm.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAABwAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T11:49:01.964Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "AuthManager.cs",
+              "DocumentMoniker": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\AuthManager.cs",
+              "RelativeDocumentMoniker": "AuthManager.cs",
+              "ToolTip": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\AuthManager.cs",
+              "RelativeToolTip": "AuthManager.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAswCcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T12:22:48.958Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "UserFeedback.cs",
+              "DocumentMoniker": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\UserFeedback.cs",
+              "RelativeDocumentMoniker": "UserFeedback.cs",
+              "ToolTip": "C:\\Users\\Geeshanu Gayan\\Desktop\\MINE\\SEM 3\\VAP\\LABSHEETS\\BookNest\\UserFeedback.cs",
+              "RelativeToolTip": "UserFeedback.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAADoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T12:04:17.919Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
